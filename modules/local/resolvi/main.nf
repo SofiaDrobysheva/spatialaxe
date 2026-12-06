@@ -35,7 +35,7 @@ process RESOLVI {
     if (workflow.profile.tokenize(',').intersect(['conda', 'mamba']).size() >= 1) {
         error("RESOLVI module does not support Conda. Please use Docker / Singularity / Podman instead.")
     }
-    
+
     prefix = task.ext.prefix ?: "${meta.id}"
     """
     mkdir -p "${prefix}.resolvi.zarr"

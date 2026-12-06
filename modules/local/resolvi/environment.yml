@@ -1,15 +1,15 @@
 channels:
-- conda-forge
-- bioconda
+  - conda-forge
+  - bioconda
 dependencies:
-- conda-forge::python=3.12.5
-- pip
-- pip:
-  - anndata==0.13.4
-  - numcodecs==0.17.1
-  - pandas==3.1.2
-  - scanpy==1.12.6
-  - scvi-tools==1.5.2
-  - scviva-tools==0.1.8
-  - spatialdata==0.9.0
-  - zarr==3.4.2
+  - conda-forge::python=3.12.5
+  - pip
+  - pip:
+      - anndata==0.13.4
+      - numcodecs==0.17.1
+      - pandas==3.1.2
+      - scanpy==1.12.6
+      - scvi-tools==1.5.2
+      - scviva-tools==0.1.8
+      - spatialdata==0.9.0
+      - zarr==3.4.2

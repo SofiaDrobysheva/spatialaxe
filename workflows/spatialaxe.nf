@@ -676,7 +676,7 @@ workflow SPATIALAXE {
             )
         }
 
-        
+
         if (resolvi){
             RESOLVI (
                 SPATIALDATA_WRITE_META_MERGE.out.sd_raw_bundle
