@@ -411,6 +411,10 @@
             "properties": {
                 "spoqc": {
                     "type": "boolean"
+                },
+                "resolvi": {
+                    "type": "boolean",
+                    "description": "Run ResolVI to denoise gene expression. Runs in the QC layer."
                 }
             }
         },

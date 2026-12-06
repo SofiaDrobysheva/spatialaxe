@@ -47,6 +47,7 @@ include { SPATIALDATA_WRITE_META_MERGE                     } from '../subworkflo
 // qc layer subworkflows
 include { OPT_FLIP_TRACK_STAT                              } from '../subworkflows/local/opt_flip_track_stat/main'
 include { SPOQC                                            } from '../subworkflows/local/spoqc/main'
+include { RESOLVI                                          } from '../modules/local/resolvi/main'
 
 // pipeline-wide QC modules (Issue #208)
 include { EMIT_BUNDLE_QC                                   } from '../modules/local/emit_bundle_qc/main'
@@ -103,6 +104,7 @@ workflow SPATIALAXE {
     tiling
     xeniumranger_only
     spoqc
+    resolvi
 
     main:
 
@@ -671,6 +673,13 @@ workflow SPATIALAXE {
                 SPATIALDATA_WRITE_META_MERGE.out.sd_raw_bundle,
                 ch_annotation,
                 ch_stainings,
+            )
+        }
+
+        
+        if (resolvi){
+            RESOLVI (
+                SPATIALDATA_WRITE_META_MERGE.out.sd_raw_bundle
             )
         }
 
