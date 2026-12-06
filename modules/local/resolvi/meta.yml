@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/nf-core/modules/master/modules/meta-schema.json
+name: "resolvi"
+description: |
+  Denoise the expression table of a SpatialData object with resolVI (unsupervised mode).
+  Corrects gene expression for segmentation errors and background, and stores the corrected
+  expression and the resolVI latent space in the table. The transfer learning
+  (semi-supervised) mode of resolVI is not supported yet.
+keywords:
+  - xenium
+  - spatial transcriptomics
+  - resolvi
+  - spatialdata
+  - denoising
+  - segmentation correction
+  - latent space
+tools:
+  - "scviva-tools":
+      description: |
+        Spatial transcriptomics analysis toolkit. Its resolVI model corrects
+        cell-by-gene counts for segmentation errors and background by modelling
+        each cell's spatial neighbourhood.
+      homepage: "https://github.com/YosefLab/scviva-tools"
+      documentation: "https://docs.scviva-tools.org/en/latest/api/reference/scviva.model.ResolVI.html"
+      tool_dev_url: "https://github.com/YosefLab/scviva-tools"
+      licence: ["BSD-3-Clause"]
+input:
+  - - meta:
+        type: map
+        description: Groovy Map containing sample information, including id
+    - spatialdata:
+        type: directory
+        description: |
+          SpatialData zarr store. Its "table" element must hold raw counts in X
+          and cell centroids in obsm["spatial"].
+output:
+  spatialdata:
+    - - meta:
+          type: map
+          description: Groovy Map containing sample information
+      - ${prefix}.resolvi.zarr:
+          type: directory
+          description: |
+            SpatialData zarr store with cells under 5 counts removed. Its "table"
+            gains the corrected expression in layers["resolvi_corrected"] and the
+            resolVI latent space in obsm["X_resolvi"]. resolVI's neighbourhood
+            intermediates (obsm "X_spatial", "index_neighbor", "distance_neighbor")
+            are dropped unless --keep_intermediates is passed via ext.args.
+          pattern: "*.resolvi.zarr"
+  versions_scviva:
+    - - ${task.process}:
+          type: string
+          description: The process the versions were collected from
+      - scviva-tools:
+          type: string
+          description: The tool name
+      - "python -c 'import scviva; print(scviva.__version__)'":
+          type: eval
+          description: The expression to obtain the version of the tool
+
+topics:
+  versions:
+    - - ${task.process}:
+          type: string
+          description: The process the versions were collected from
+      - scviva-tools:
+          type: string
+          description: The tool name
+      - "python -c 'import scviva; print(scviva.__version__)'":
+          type: eval
+          description: The expression to obtain the version of the tool
+
+authors:
+  - "@SofiaDrobysheva"
+maintainers:
+  - "@SofiaDrobysheva"

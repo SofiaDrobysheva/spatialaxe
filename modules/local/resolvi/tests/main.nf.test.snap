@@ -1,0 +1,71 @@
+{
+    "resolvi - spatialdata - stub": {
+        "content": [
+            {
+                "0": [
+                    [
+                        {
+                            "id": "test_run_resolvi"
+                        },
+                        [
+                            "zarr.json:md5,d41d8cd98f00b204e9800998ecf8427e"
+                        ]
+                    ]
+                ],
+                "1": [
+                    [
+                        "RESOLVI",
+                        "scviva-tools",
+                        "0.1.8"
+                    ]
+                ],
+                "spatialdata": [
+                    [
+                        {
+                            "id": "test_run_resolvi"
+                        },
+                        [
+                            "zarr.json:md5,d41d8cd98f00b204e9800998ecf8427e"
+                        ]
+                    ]
+                ],
+                "versions_scviva": [
+                    [
+                        "RESOLVI",
+                        "scviva-tools",
+                        "0.1.8"
+                    ]
+                ]
+            }
+        ],
+        "timestamp": "2026-12-03T15:37:07.038145",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "26.10.5"
+        }
+    },
+    "resolvi - spatialdata": {
+        "content": [
+            [
+                15,
+                10
+            ],
+            [
+                15,
+                5006
+            ],
+            [
+                [
+                    "RESOLVI",
+                    "scviva-tools",
+                    "0.1.8"
+                ]
+            ]
+        ],
+        "timestamp": "2026-12-04T16:05:51.672439",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "26.10.5"
+        }
+    }
+}
