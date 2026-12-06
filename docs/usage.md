@@ -117,10 +117,22 @@ nextflow run nf-core/spatialaxe \
    --spoqc true
 ```
 
+To run [ResolVI](https://docs.scvi-tools.org/en/1.3.3/user_guide/models/resolvi.html) and denoise the gene expression set an additional option:
+
+```bash
+nextflow run nf-core/spatialaxe \
+   -profile <docker/singularity/.../institute> \
+   --input samplesheet.csv \
+   --outdir <OUTDIR> \
+   --mode qc \
+   --resolvi true
+```
+
 - QC methods:
   - [MultiQC Xenium Extra Plugin](https://github.com/MultiQC/xenium-extra)
   - [OPT](https://github.com/JEFworks-Lab/off-target-probe-tracker)
   - [spoQC](https://github.com/heylf/spoQC)
+  - [ResolVI](https://docs.scvi-tools.org/en/1.3.3/user_guide/models/resolvi.html)
 
 ### Image-based Segmentation mode (--mode image): <br>
 

@@ -14,6 +14,10 @@
 
 > Ewels P, Magnusson M, Lundin S, Käller M. MultiQC: summarize analysis results for multiple tools and samples in a single report. Bioinformatics. 2016 Oct 1;32(19):3047-8. doi: 10.1093/bioinformatics/btw354. Epub 2016 Jun 16. PubMed PMID: 27312411; PubMed Central PMCID: PMC5039924.
 
+- [ResolVI](https://pubmed.ncbi.nlm.nih.gov/42786290/)
+
+> Ergen C, Yosef N. ResolVI: addressing noise and bias in spatial transcriptomics. Nat Methods. 2026 Oct;23(10):2003-2014. doi: 10.1038/s41592-026-03212-9. Epub 2026 Sep 24. PubMed PMID: 42786290.
+
 ## Software packaging/containerisation tools
 
 - [Anaconda](https://anaconda.com)

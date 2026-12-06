@@ -50,6 +50,7 @@ The pipeline supports the following tools:
   - [MultiQC Xenium Extra Plugin](https://github.com/MultiQC/xenium-extra)
   - [OPT](https://github.com/JEFworks-Lab/off-target-probe-tracker)
   - [spoQC](https://github.com/heylf/spoQC)
+  - [ResolVI](https://doi.org/10.1038/s41592-026-03212-9)
 
 ## Usage
 

@@ -180,6 +180,9 @@ The pipeline is built using [Nextflow](https://www.nextflow.io/) and processes d
     - `hqtr_output_ac_prob/` HQTR ambient-contamination probabilities
     - `hqtr_output_qv_prob/` HQTR quality-value probabilities
     - `hqtr_output_mask_raw/` / `hqtr_output_mask_smoothed_raw/` raw/smoothed HQTR mask
+- `resolvi/` generated only when running with `--resolvi`
+  - `${meta.id}/`
+    - `${meta.id}.resolvi.zarr/` spatialdata bundle with the ResolVI results (denoised gene expression and latent representation; note, cells with fewer than 5 counts are removed)
 - `multiqc/`
   - `multiqc_report.html`: a standalone HTML file that can be viewed in your web browser.
   - `multiqc_data/`: directory containing parsed statistics from the different tools used in the pipeline.

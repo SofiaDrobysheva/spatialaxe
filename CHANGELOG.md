@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### `Added`
 
+- Added [ResolVI](https://doi.org/10.1038/s41592-026-03212-9) to denoise gene expression: new local module `modules/local/resolvi/` and wired the module into the QC layer of `workflows/spatialaxe.nf`.
+
 ### `Fixed`
 
 - `emit_bundle_qc.py` and `emit_pipeline_qc.py` were not taken NaNs into account which leads to problems with MultiQC
